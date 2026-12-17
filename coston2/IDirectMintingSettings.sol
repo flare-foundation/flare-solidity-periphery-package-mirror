@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity >=0.7.6 <0.9;
 
-import {IForbiddenAddressList} from "./flareSmartContracts/interfaces/IForbiddenAddressList.sol";
+import {IForbiddenAddressList} from "./IForbiddenAddressList.sol";
 
 /**
  * Direct minting settings interface.
